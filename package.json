@@ -1,0 +1,19 @@
+{
+  "name": "falling-sand-simulator-mini",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A tiny pixel-art falling sand simulator with sand, water, walls, and brush tools.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "keywords": ["falling-sand", "sandbox", "canvas", "pixel-art", "simulation", "typescript"],
+  "author": "IDYOGI",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.5"
+  }
+}
