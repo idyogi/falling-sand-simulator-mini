@@ -2,6 +2,10 @@
 
 A tiny pixel-art sandbox where sand falls, water flows, and walls shape the terrain. Built with HTML5 Canvas, TypeScript, and Vite.
 
+## Screenshot
+
+![Falling Sand Simulator Mini](assets/falling-sand-simulator-mini.png)
+
 ## Features
 
 - Sand, water, wall, and eraser tools
@@ -41,6 +45,8 @@ The static site is generated in `dist/`.
 
 ```text
 falling-sand-simulator-mini/
+├── assets/
+│   └── falling-sand-simulator-mini.png
 ├── index.html
 ├── src/
 │   ├── main.ts
